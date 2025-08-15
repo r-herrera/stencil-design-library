@@ -1,0 +1,16 @@
+
+:host {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.icon--small { width: 0.75rem; height: 0.75rem; }
+.icon--medium { width: 1rem; height: 1rem; }
+.icon--large { width: 1.5rem; height: 1.5rem; }
+

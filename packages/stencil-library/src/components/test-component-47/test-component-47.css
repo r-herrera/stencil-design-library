@@ -1,0 +1,46 @@
+:host {
+  display: block;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin: 0.5rem 0;
+}
+
+.component {
+  font-family: Arial, sans-serif;
+}
+
+.component--small {
+  font-size: 0.8rem;
+}
+
+.component--medium {
+  font-size: 1rem;
+}
+
+.component--large {
+  font-size: 1.2rem;
+}
+
+.component--disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+button {
+  background: #007cba;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #005a8b;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
